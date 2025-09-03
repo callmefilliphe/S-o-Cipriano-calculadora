@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>😇 São Cipriano Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>😇 São Cipriano Calculadora</h1>
+        <p>nós amamos surezinha de 20% na euro</p>
+        <p>Insira as odds (cotações) de 2 a 3 resultados e o valor total a ser apostado.</p>
+
+        <div class="input-group">
+            <label for="odds1">Odd Resultado 1:</label>
+            <input type="number" id="odds1" step="0.01" min="1" placeholder="Ex: 2.10">
+        </div>
+
+        <div class="input-group">
+            <label for="odds2">Odd Resultado 2:</label>
+            <input type="number" id="odds2" step="0.01" min="1" placeholder="Ex: 2.50">
+        </div>
+        
+        <div class="input-group">
+            <label for="odds3">Odd Resultado 3 (opcional):</label>
+            <input type="number" id="odds3" step="0.01" min="1" placeholder="Ex: 4.00">
+        </div>
+
+        <div class="input-group">
+            <label for="totalStake">Valor Total a Apostar (R$):</label>
+            <input type="number" id="totalStake" step="0.01" min="0.01" placeholder="Ex: 100">
+        </div>
+
+        <button id="calculateButton">Calcular</button>
+
+        <div id="results" class="results">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
